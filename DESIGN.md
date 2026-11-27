@@ -1,5 +1,8 @@
 # 设计说明：长时运行的研究数字员工
 
+> **代码仓库**：https://github.com/wdmzsslj/research-digital-employee  
+> **实跑成果样例**：[Coding Agent 调研报告 (`examples/coding-agent-research/report.md`)](https://github.com/wdmzsslj/research-digital-employee/blob/main/examples/coding-agent-research/report.md) ｜ [完整执行轨迹 (`examples/coding-agent-research/trace_report.md`)](https://github.com/wdmzsslj/research-digital-employee/blob/main/examples/coding-agent-research/trace_report.md)
+
 本文档对应测试题要求的 4 个核心设计问题，阐述本系统的设计边界、关键技术取舍及演进路线。
 
 ---
