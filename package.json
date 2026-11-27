@@ -1,0 +1,31 @@
+{
+  "name": "research-digital-employee",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Long-running Research Digital Employee MVP with durable checkpoints, fault tolerance, observability, and role/infra separation.",
+  "scripts": {
+    "start": "tsx src/cli.ts start",
+    "resume": "tsx src/cli.ts resume",
+    "status": "tsx src/cli.ts status",
+    "list": "tsx src/cli.ts list",
+    "trace": "tsx src/cli.ts trace",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@mozilla/readability": "^0.6.0",
+    "dotenv": "^16.4.7",
+    "linkedom": "^0.18.9",
+    "openai": "^4.87.3",
+    "turndown": "^7.2.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "@types/turndown": "^5.0.5",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2",
+    "vitest": "^3.0.8"
+  }
+}
